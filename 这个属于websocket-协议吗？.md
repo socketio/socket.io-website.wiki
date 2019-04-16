@@ -1,0 +1,1 @@
+用该DEMO测试socket通道，接收数据乱码，想确定下该协议通讯属于websocket 还是socket？
